@@ -1,0 +1,12 @@
+{
+  "name": "borrowbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first lending desk for shared gear.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=20" }
+}
